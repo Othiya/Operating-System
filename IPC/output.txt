@@ -1,0 +1,70 @@
+Staff 2 began reviewing logbook at time 0 Operations completed = 0
+Operative 8 has arrived at typewriting station 1 at time 0
+Operative 8 has began writing at station 1 at time 0
+Operative 2 has arrived at typewriting station 3 at time 0
+Operative 2 has began writing at station 3 at time 0
+Operative 14 has arrived at typewriting station 3 at time 0
+Operative 14 has began writing at station 3 at time 0
+Staff 1 began reviewing logbook at time 0 Operations completed = 0
+Operative 1 has arrived at typewriting station 2 at time 0
+Operative 1 has began writing at station 2 at time 1
+Operative 7 has arrived at typewriting station 4 at time 1
+Operative 7 has began writing at station 4 at time 1
+Operative 10 has arrived at typewriting station 3 at time 1
+Operative 10 has began writing at station 3 at time 1
+Operative 4 has arrived at typewriting station 1 at time 1
+Operative 4 has began writing at station 1 at time 1
+Staff 2 finished reviewing logbook at time 1
+Operative 13 has arrived at typewriting station 2 at time 1
+Operative 13 has began writing at station 2 at time 1
+Operative 5 has arrived at typewriting station 2 at time 1
+Operative 5 has began writing at station 2 at time 2
+Operative 3 has arrived at typewriting station 4 at time 2
+Operative 3 has began writing at station 4 at time 2
+Staff 2 began reviewing logbook at time 2 Operations completed = 0
+Operative 9 has arrived at typewriting station 2 at time 3
+Operative 9 has began writing at station 2 at time 3
+Operative 15 has arrived at typewriting station 4 at time 3
+Operative 15 has began writing at station 4 at time 3
+Staff 1 finished reviewing logbook at time 3
+Operative 6 has arrived at typewriting station 3 at time 3
+Operative 6 has began writing at station 3 at time 3
+Operative 12 has arrived at typewriting station 1 at time 3
+Operative 12 has began writing at station 1 at time 3
+Staff 2 finished reviewing logbook at time 4
+Operative 11 has arrived at typewriting station 4 at time 6
+Operative 11 has began writing at station 4 at time 6
+Staff 2 began reviewing logbook at time 6 Operations completed = 0
+Staff 1 began reviewing logbook at time 7 Operations completed = 0
+Staff 2 finished reviewing logbook at time 8
+Operative 2 has completed document recreation at time 9
+Operative 8 has completed document recreation at time 9
+Operative 14 has completed document recreation at time 9
+Operative 7 has completed document recreation at time 10
+Operative 4 has completed document recreation at time 10
+Operative 1 has completed document recreation at time 10
+Operative 10 has completed document recreation at time 10
+Staff 2 began reviewing logbook at time 10 Operations completed = 0
+Operative 13 has completed document recreation at time 11
+Operative 5 has completed document recreation at time 11
+Staff 1 finished reviewing logbook at time 11
+Operative 3 has completed document recreation at time 12
+Operative 9 has completed document recreation at time 12
+Unit 1 has completed document recreation phase at time 12
+Unit 1 has started writing at time 12
+Operative 15 has completed document recreation at time 12
+Operative 12 has completed document recreation at time 13
+Operative 6 has completed document recreation at time 13
+Unit 2 has completed document recreation phase at time 13
+Unit 2 has started writing at time 13
+Staff 1 began reviewing logbook at time 14 Operations completed = 0
+Staff 2 finished reviewing logbook at time 14
+Unit 1 has completed intelligence distribution at time 15
+Operative 11 has completed document recreation at time 16
+Unit 3 has completed document recreation phase at time 16
+Unit 3 has started writing at time 16
+Unit 2 has completed intelligence distribution at time 16
+Staff 2 began reviewing logbook at time 16 Operations completed = 2
+Staff 1 finished reviewing logbook at time 17
+Staff 1 began reviewing logbook at time 18 Operations completed = 2
+Unit 3 has completed intelligence distribution at time 19
